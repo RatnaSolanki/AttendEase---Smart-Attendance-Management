@@ -24,8 +24,7 @@ AttendEase is a full-stack attendance management system designed for organizatio
 ## Tech Stack
 
 * Frontend: Next.js, React
-* Backend: API Routes / Node.js
-* Database: (MongoDB / MySQL – mention yours)
+* Database: Firestore
 * Deployment: Vercel
 
 
